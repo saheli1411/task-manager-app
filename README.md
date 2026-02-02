@@ -1,41 +1,21 @@
-# Task Management Application
+# Task Management App
 
-## Overview
-A simple full-stack task management web application where users can create, view, update, and delete tasks.
+This is a simple full stack task management web application.
 
 ## Tech Stack
 - Frontend: HTML, CSS, JavaScript
-- Backend: Node.js, Express.js
-- Database: MongoDB
+- Backend: Node.js, Express
+- Database: MongoDB Atlas
 
 ## Features
-- Add new tasks
-- View all tasks
+- Add tasks
+- View tasks
 - Update task status
 - Delete tasks
-- Persistent data storage
 
-## Setup Instructions
-
-## API Endpoints
-
-### Get All Tasks
-- Method: GET
-- Endpoint: /api/tasks
-
-### Create Task
-- Method: POST
-- Endpoint: /api/tasks
-- Body:
-```json
-{
-  "title": "Task title",
-  "status": "Pending"
-}
-
+## How to Run
 
 ### Backend
 ```bash
-cd backend
 npm install
-npx nodemon server.js
+npm start
