@@ -1,2 +1,2 @@
 # task-manager-app
-Task Management
+Task Management: Simple full stack task manager app
